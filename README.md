@@ -1,8 +1,8 @@
-# 🔗 멍냥포 Smart Contracts
+# 멍냥포 Smart Contracts
 
 멍냥포 플랫폼의 핵심 스마트 컨트랙트 문서입니다. Hyperledger Besu 프라이빗 네트워크에 배포됩니다.
 
-## 📋 목차
+## 목차
 
 - [개요](#개요)
 - [GuardianRegistry](#guardianregistry)
@@ -558,3 +558,4 @@ src/abis/
 ## 라이선스
 
 MIT License
+
